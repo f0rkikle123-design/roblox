@@ -1,0 +1,27 @@
+.first-paragraph h1 {
+font-size: 200px;
+justify-content: center;
+text-align: center;
+display: flex;
+}
+body {
+    height: 100vh;
+    background-image: url(file:///C:/Users/Programisci/Downloads/4841565.jpg);
+    background-size: auto;
+}
+ul li {
+    font-size: 200px;
+justify-content: center;
+text-align: center;
+display: flex;
+color: #fff;
+}
+.roblox-icon img {
+    width: 500px;
+   cursor: pointer;
+}
+.roblox-icon figcaption a {
+    font-size: 300px;
+    text-decoration: none;
+    color: #000;
+}
